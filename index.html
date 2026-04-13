@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Assistant — Chat UI</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="app-wrapper" id="appWrapper">
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <button class="btn-new-chat" id="newChatBtn">
+          <i class="fa-solid fa-plus"></i>
+          <span>New Chat</span>
+        </button>
+      </div>
+
+      <div class="sidebar-history">
+        <p class="history-label">CHAT HISTORY</p>
+        <ul class="history-list" id="historyList">
+          <!-- Items added dynamically -->
+        </ul>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="user-profile">
+          <div class="user-avatar-box">U</div>
+          <div class="user-info">
+            <span class="user-name">User</span>
+            <span class="user-email">user@example.com</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Mobile Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ===== MAIN ===== -->
+    <main class="main-content" id="mainContent">
+
+      <!-- Topbar -->
+      <header class="topbar">
+        <button class="btn-hamburger" id="hamburgerBtn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="topbar-center">
+          <div class="topbar-logo">
+            <div class="topbar-logo-icon">
+              <i class="fa-solid fa-star-of-life"></i>
+            </div>
+            <span>AI Assistant</span>
+          </div>
+        </div>
+
+        <button class="btn-theme" id="themeToggle" title="Toggle theme">
+          <!-- Icon set by JS -->
+          <i class="fa-solid fa-sun" id="themeIcon"></i>
+        </button>
+      </header>
+
+      <!-- Messages Section -->
+      <section class="messages-section" id="messagesSection">
+
+        <!-- Welcome Screen -->
+        <div class="welcome-screen" id="welcomeScreen">
+          <h1 class="welcome-heading">How can I help?</h1>
+          <p class="welcome-sub">Ask me anything or choose from suggestions below to get started</p>
+
+          <div class="suggestions-grid" id="suggestionsGrid">
+            <div class="suggestion-card" data-text="Help me brainstorm ideas for a new project">
+              <div class="card-icon-wrap">
+                <i class="fa-regular fa-lightbulb"></i>
+              </div>
+              <div class="card-text">
+                <h6>Brainstorm</h6>
+                <p>Help me brainstorm ideas for…</p>
+              </div>
+            </div>
+            <div class="suggestion-card" data-text="Help me write code for a Python function">
+              <div class="card-icon-wrap">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <div class="card-text">
+                <h6>Code Help</h6>
+                <p>Help me write code for…</p>
+              </div>
+            </div>
+            <div class="suggestion-card" data-text="Explain how machine learning works">
+              <div class="card-icon-wrap">
+                <i class="fa-solid fa-star-of-life"></i>
+              </div>
+              <div class="card-text">
+                <h6>Explain</h6>
+                <p>Explain how to…</p>
+              </div>
+            </div>
+            <div class="suggestion-card" data-text="Write a great cover letter for a software engineer position">
+              <div class="card-icon-wrap">
+                <i class="fa-solid fa-pen-nib"></i>
+              </div>
+              <div class="card-text">
+                <h6>Write</h6>
+                <p>Write a great…</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Messages Container -->
+        <div class="messages-container" id="messagesContainer"></div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-row" id="typingIndicator" style="display:none;">
+          <div class="ai-avatar-msg">
+            <span>AI</span>
+          </div>
+          <div class="typing-bubble">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Input Area -->
+      <div class="input-area-wrapper">
+        <div class="input-box" id="inputBox">
+          <!-- Hidden real file input -->
+          <input type="file" id="fileInput" accept="image/*,.pdf,.txt,.doc,.docx,.csv" style="display:none;" multiple />
+          <button class="btn-attach" id="attachBtn" title="Attach file">
+            <i class="fa-solid fa-paperclip"></i>
+          </button>
+          <textarea
+            id="messageInput"
+            class="chat-textarea"
+            placeholder="Ask me anything…"
+            rows="1"
+          ></textarea>
+          <!-- Resize handle visual (decorative) -->
+          <div class="resize-handle">
+            <i class="fa-solid fa-up-down"></i>
+          </div>
+          <button class="btn-send" id="sendBtn" disabled>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+        <p class="input-hint">Press Enter to send • Shift+Enter for new line</p>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Chat JS -->
+  <script src="js/chat.js"></script>
+</body>
+</html>
