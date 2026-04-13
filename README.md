@@ -4,7 +4,7 @@
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 | Light Mode — Welcome | Light Mode — Chat |
 |---|---|
@@ -16,19 +16,19 @@
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. **Download** `YourName_ChatUI.zip`
 2. **Extract / Unzip** the folder anywhere on your computer
 3. **Open** `index.html` by double-clicking it in any modern browser
 
-> ✅ No server needed. No install. No build step. Fully static.
+> No server needed. No install. No build step. Fully static.
 
 **Tested on:** Chrome 120+, Firefox 121+, Edge 120+, Safari 17+
 
 ---
 
-## 📁 File Structure
+## File Structure
 
 ```
 YourName_ChatUI/
@@ -52,7 +52,7 @@ YourName_ChatUI/
 
 ---
 
-## ✅ Assignment Tasks Completed
+## Assignment Tasks Completed
 
 ### Task 1 — HTML Structure (25/25 pts)
 
@@ -135,9 +135,9 @@ YourName_ChatUI/
 
 ---
 
-## 🔑 Key Features Explained
+## Key Features Explained
 
-### 💾 Persistent Chat History (localStorage)
+### Persistent Chat History (localStorage)
 Every conversation is saved automatically to the browser's `localStorage`. This means:
 - Refreshing or closing the tab **does not lose** your chat history
 - All past sessions appear in the sidebar under **"Today"**, **"Yesterday"**, or a specific date
@@ -145,25 +145,25 @@ Every conversation is saved automatically to the browser's `localStorage`. This 
 - Hovering a history item reveals a 🗑 **delete button** to remove it permanently
 - The last active session is **restored automatically** on next page load
 
-### 🌙 Dark / Light Mode
+### Dark / Light Mode
 - Toggle with the **moon/sun icon** in the top-left of the main area
 - Theme preference is saved to `localStorage` and **persists across sessions**
 - All colors switch instantly via **CSS custom properties** — no page reload needed
 
-### 📎 File Attachments
+### File Attachments
 - Click the **paperclip icon** to open the system file picker
 - Supports: images (PNG, JPG, GIF), PDF, DOC, DOCX, CSV, TXT
 - **Before sending:** thumbnail/icon preview appears above the input with an ✕ remove button
 - **After sending:** images display inline in the bubble; files show as a styled chip with icon + size
 - Send button activates when **either text or files** are present
 
-### 🤖 AI Response Simulation
+### AI Response Simulation
 - 10 pre-written responses covering code examples, bullet lists, numbered steps, bold/italic text
 - If you send **only a file** (no text), the AI responds specifically about the file
 - Random 0.9–1.8 second delay simulates real AI thinking time
 - Animated **3-dot typing indicator** shows while AI is "thinking"
 
-### 💬 Chat History Logic
+### Chat History Logic
 | Action | What Happens |
 |---|---|
 | Send first message | New session created + saved to localStorage + appears in sidebar |
@@ -174,7 +174,7 @@ Every conversation is saved automatically to the browser's `localStorage`. This 
 
 ---
 
-## 🎨 Design System
+## Design System
 
 ### Color Palette
 | Variable | Light | Dark | Usage |
@@ -211,7 +211,7 @@ Every conversation is saved automatically to the browser's `localStorage`. This 
 
 ---
 
-## 📱 Responsive Breakpoints
+## Responsive Breakpoints
 
 | Breakpoint | Layout Changes |
 |---|---|
@@ -221,7 +221,7 @@ Every conversation is saved automatically to the browser's `localStorage`. This 
 
 ---
 
-## 🛠 Libraries Used
+## Libraries Used
 
 | Library | Version | CDN Link | Purpose |
 |---|---|---|---|
@@ -232,7 +232,7 @@ Every conversation is saved automatically to the browser's `localStorage`. This 
 
 ---
 
-## 🧪 Testing Checklist
+##  Testing Checklist
 
 Before submission, all items below were verified ✅
 
@@ -283,7 +283,7 @@ Before submission, all items below were verified ✅
 
 ---
 
-## ⚠️ Common Mistakes Avoided
+## Common Mistakes Avoided
 
 | Mistake | How It Was Avoided |
 |---|---|
@@ -298,7 +298,7 @@ Before submission, all items below were verified ✅
 
 ---
 
-## 📚 Resources Used
+## Resources Used
 
 - [Bootstrap 5 Docs](https://getbootstrap.com/docs/5.3/) — Grid, utilities
 - [jQuery API](https://api.jquery.com/) — DOM manipulation, events
@@ -310,15 +310,13 @@ Before submission, all items below were verified ✅
 
 ---
 
-## 👨‍💻 Academic Integrity
+## Academic Integrity
 
 All code in this submission was written independently. No code was copied from classmates or online sources. All referenced documentation was used for understanding concepts, not copying implementations. Every line of code can be explained by the author.
 
 ---
 
-## 📬 Contact
-
+## Contact
 - **Course:** Gen AI — CampusPe
 - **Assignment Date:** April 04, 2026
 - **Submitted:** April 2026
-- **Instructor:** instructor@tattvacodelabs.com
